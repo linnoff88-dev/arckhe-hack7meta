@@ -1,32 +1,32 @@
 # 7 Hacks do Algoritmo do Facebook em 2026 (Atualizado Março 2026)
 
 ## 1. O Facebook mostra posts para desconhecidos
-O alcance não depende mais apenas dos seus seguidores. Até **50% do Feed** vem de contas que o usuário não segue. Seu conteúdo precisa ser claro, interessante e relevante até para quem nunca viu você antes.
+O alcance nêo depende mais apenas dos seus seguidores. Até **50% do Feed** vem de contas que o usuário nêo segue. Seu conteúdo precisa ser claro, interessante e relevante até para quem nunca viu você antes.
 
 **Dados atuais:**
 - Alcance orgânico médio no Facebook: apenas **2%** dos seguidores
 - Alcance orgânico no Instagram: **3-4%** dos seguidores (queda de 12% ano a ano)
 
-**Plano de ação:**
+**Plano de açêo:**
 - Pare de criar conteúdo só para seguidores.
 - Comece a criar conteúdo para desconhecidos.
 - Faça posts que qualquer pessoa entenda de imediato.
 
 **Prompt:**
-> Atue como um estrategista viral de redes sociais. Crie 20 ganchos de posts para Facebook, pensados para prender a atenção de pessoas que não me seguem. Os ganchos devem gerar curiosidade, emoção ou controvérsia.
+> Atue como um estrategista viral de redes sociais. Crie 20 ganchos de posts para Facebook, pensados para prender a atençêo de pessoas que nêo me seguem. Os ganchos devem gerar curiosidade, emoçêo ou controvérsia.
 
 ## 2. Comentários importam mais do que curtidas
-O algoritmo prioriza sinais de interação significativa. Os novos pesos do algoritmo em 2026:
+O algoritmo prioriza sinais de interaçêo significativa. Os novos pesos do algoritmo em 2026:
 
 | Sinal | Peso |
 |---|---|
-| Watch time (tempo de visualização) | **35%** |
+| Watch time (tempo de visualizaçêo) | **35%** |
 | Sends per reach (compartilhamentos diretos) | **20%** |
 | Saves (salvamentos) | Alto |
 | Comentários e profundidade de conversa | Alto |
 | Likes (curtidas) | **Apenas 5%** |
 
-**Plano de ação:**
+**Plano de açêo:**
 - Crie posts para gerar conversa e compartilhamentos diretos.
 - Em vez de apenas informar, faça perguntas.
 - Inicie debates e estimule respostas.
@@ -35,10 +35,10 @@ O algoritmo prioriza sinais de interação significativa. Os novos pesos do algo
 **Prompt:**
 > Atue como um estrategista de engajamento no Facebook. Gere 25 perguntas para posts no Facebook, criadas para estimular conversa e comentários no nicho de [INSERIR NICHO].
 
-## 3. Conteúdo fresco recebe mais distribuição
-Posts novos tendem a receber prioridade. Consistência é mais importante do que perfeição.
+## 3. Conteúdo fresco recebe mais distribuiçêo
+Posts novos tendem a receber prioridade. Consistência é mais importante do que perfeiçêo.
 
-**Plano de ação:**
+**Plano de açêo:**
 - Publique de 1 a 2 vezes por dia.
 - Mantenha frequência.
 - Aumente o volume para ampliar suas chances de viralizar.
@@ -47,13 +47,13 @@ Posts novos tendem a receber prioridade. Consistência é mais importante do que
 > Atue como um estrategista de conteúdo. Crie um plano de postagens para 30 dias no Facebook para o nicho [INSERIR NICHO]. Inclua ganchos diários, ideias de posts e perguntas de engajamento.
 
 ## 4. A IA mede interesse real (UTIS)
-O algoritmo utiliza o modelo **UTIS (User True Interest Survey)**, lançado em janeiro de 2026, que observa tempo de pausa, leitura, velocidade de rolagem e outros sinais de atenção. O filtro primário para Reels é a **porcentagem de usuários que superam os 3 primeiros segundos** de visualização.
+O algoritmo utiliza o modelo **UTIS (User True Interest Survey)**, lançado em janeiro de 2026, que observa tempo de pausa, leitura, velocidade de rolagem e outros sinais de atençêo. O filtro primário para Reels é a **porcentagem de usuários que superam os 3 primeiros segundos** de visualizaçêo.
 
-**Plano de ação:**
+**Plano de açêo:**
 - Escreva posts que façam a pessoa parar de rolar.
-- Use ganchos fortes no início — os primeiros 3 segundos são decisivos.
-- Aposte em curiosidade e emoção.
-- O tamanho do perfil não importa mais: um perfil pequeno com alto engajamento real pode superar um perfil grande.
+- Use ganchos fortes no início — os primeiros 3 segundos sêo decisivos.
+- Aposte em curiosidade e emoçêo.
+- O tamanho do perfil nêo importa mais: um perfil pequeno com alto engajamento real pode superar um perfil grande.
 
 **Exemplos de gancho:**
 - Se eu tivesse que recomeçar do zero hoje...
@@ -65,7 +65,7 @@ O algoritmo utiliza o modelo **UTIS (User True Interest Survey)**, lançado em j
 ## 5. Conteúdo original recebe prioridade
 A Meta favorece conteúdo autoral, experiências reais, opiniões próprias e histórias autênticas. Conteúdo reciclado de outras plataformas (ex.: vídeos com marca d'água do TikTok) é **penalizado ativamente** pelo algoritmo.
 
-**Plano de ação:**
+**Plano de açêo:**
 - Transforme suas experiências em conteúdo.
 - Compartilhe suas opiniões.
 - Use storytelling para se conectar com a audiência.
@@ -80,12 +80,12 @@ A Meta favorece conteúdo autoral, experiências reais, opiniões próprias e hi
 Vídeos curtos continuam sendo o formato mais rápido para crescer. Novidades de março 2026:
 - Limite ampliado para **até 20 minutos**
 - **Linked Reels**: permite conectar Reels entre si de forma encadeada
-- **Early Access Reels**: criadores podem bloquear temporariamente o Reel para que apenas seguidores vejam o conteúdo completo (não-seguidores veem preview desfocada)
+- **Early Access Reels**: criadores podem bloquear temporariamente o Reel para que apenas seguidores vejam o conteúdo completo (nêo-seguidores veem preview desfocada)
 - App **Edits** atualizado com Freeze Frame, efeitos sonoros e teleprompter
 - Criadores de Reels em **22 países** têm acesso a catálogos de produtos para incorporar em vídeos
 
 ### Carrosséis — O formato surpresa de 2026
-Dados da Hootsuite mostram que carrosséis são o formato com **maior engajamento orgânico** em 2026:
+Dados da Hootsuite mostram que carrosséis sêo o formato com **maior engajamento orgânico** em 2026:
 
 | Formato | Taxa de Engajamento |
 |---|---|
@@ -93,7 +93,7 @@ Dados da Hootsuite mostram que carrosséis são o formato com **maior engajament
 | Reels | **1,74%** |
 | Imagem única | **1,26%** |
 
-**Plano de ação:**
+**Plano de açêo:**
 - Crie Reels curtos com ganchos fortes nos primeiros 3 segundos.
 - Use carrosséis para conteúdo educativo e listas — eles superam Reels em engajamento.
 - Explore Linked Reels para criar séries de conteúdo.
@@ -105,7 +105,7 @@ Dados da Hootsuite mostram que carrosséis são o formato com **maior engajament
 ## 7. Conteúdo útil é recompensado
 A IA da Meta favorece conteúdos que ensinam, ajudam ou resolvem problemas.
 
-**Plano de ação:**
+**Plano de açêo:**
 - Publique conteúdo educativo.
 - Ensine algo aplicável.
 - Resolva problemas reais da audiência.
@@ -119,23 +119,23 @@ A IA da Meta favorece conteúdos que ensinam, ajudam ou resolvem problemas.
 
 ### Algoritmo Andromeda (Ads)
 O sistema Andromeda, rodando em chips NVIDIA GH200, é **100x mais rápido** na correspondência de pessoas a anúncios e processa **10.000x mais variantes** em paralelo. Impactos:
-- **Lookalike Audiences estão sendo eliminados** — substituídos por modelos preditivos de machine learning
-- Diversidade criativa real é obrigatória (não basta trocar gancho)
+- **Lookalike Audiences estêo sendo eliminados** — substituídos por modelos preditivos de machine learning
+- Diversidade criativa real é obrigatória (nêo basta trocar gancho)
 - **90% do inventário de anúncios é vertical** — formato 9:16 é imperativo para eficiência de CPM
-- Segmentações ultra-específicas estão sendo substituídas por públicos amplos guiados por IA
+- Segmentações ultra-específicas estêo sendo substituídas por públicos amplos guiados por IA
 
 ### GEM (Generative Ad Model)
 Em desenvolvimento: o anunciante informa apenas a **URL do produto + orçamento + prompt básico** e a IA gera todo o criativo (imagens, textos, títulos e animações) automaticamente.
 
 ### 47 Novas Regras de Política de Anúncios
 - **Rotulagem obrigatória de conteúdo gerado por IA** — ausência já representa 14% das rejeições
-- **Partnership Ads obrigatório** para collabs com criadores — simular conteúdo orgânico pago sem disclosure é violação grave
+- **Partnership Ads obrigatório** para collabs com criadores — simular conteúdo orgânico pago sem disclosure é violaçêo grave
 - Criptoativos DeFi, memecoins e ICOs foram proibidos
 - Linguagem indireta sobre saúde recebe o mesmo tratamento que perguntas diretas
 
-### Moderação e Políticas de Conteúdo
+### Moderaçêo e Políticas de Conteúdo
 - **Fim do fact-checking por terceiros** — substituído por "Community Notes" (modelo do X/Twitter)
-- Moderação humana reduzida — foco apenas em violações graves (terrorismo, exploração infantil, drogas, golpes)
+- Moderaçêo humana reduzida — foco apenas em violações graves (terrorismo, exploraçêo infantil, drogas, golpes)
 - Conteúdo político voltou a ser recomendado no Feed
 - IA de segurança detecta **5.000 golpes/dia** antes invisíveis e reduziu perfis falsos de celebridades em **80%+**
 
@@ -143,20 +143,20 @@ Em desenvolvimento: o anunciante informa apenas a **URL do produto + orçamento 
 - **Anúncios globais** desde janeiro (Carousel, Advantage+ Catalog, Advantage+ App)
 - **"Dear Algo"**: recurso que permite personalizar o feed escrevendo instruções em linguagem natural (efeito dura 3 dias)
 - Trending Topics disponíveis nos EUA
-- Categorização de contas sugeridas por tópicos
+- Categorizaçêo de contas sugeridas por tópicos
 
 ### Assinaturas Premium (em teste)
 A Meta iniciou testes de planos premium no Instagram, Facebook e WhatsApp:
 - Listas de audiência ilimitadas no Instagram
-- Ver seguidores que não te seguem de volta
+- Ver seguidores que nêo te seguem de volta
 - Visualizar Stories de forma anônima
 - Acesso expandido a funcionalidades de IA (incluindo gerador de vídeo Vibes)
 
 ### IA Shopping (anunciado em 25/03/2026)
 Na conferência Shoptalk, a Meta lançou experiência que exibe ao consumidor um **resumo gerado por IA** com informações de produto, avaliações, preço e contexto da marca ao clicar em um anúncio. Checkout integrado com Stripe, PayPal, e integrações planejadas com Shopify, Amazon, Mercado Livre e Shopee.
 
-### Interrupção Global de 3 de Março
-A Meta sofreu interrupção que afetou Facebook, Instagram e Gerenciador de Anúncios. Anunciantes relataram queda na qualidade de leads, aumento de custos e instabilidade na entrega mesmo após a normalização.
+### Interrupçêo Global de 3 de Março
+A Meta sofreu interrupçêo que afetou Facebook, Instagram e Gerenciador de Anúncios. Anunciantes relataram queda na qualidade de leads, aumento de custos e instabilidade na entrega mesmo após a normalizaçêo.
 
 ---
 
@@ -165,10 +165,10 @@ Para crescer no Facebook e Instagram em 2026, o ideal é criar conteúdo:
 - **Original** (sem reciclar de outras plataformas)
 - **Útil** (educativo, prático, resolutivo)
 - **Frequente** (1-2x por dia)
-- **Envolvente** (foque em compartilhamentos e comentários, não curtidas)
-- **Para desconhecidos** (50% do Feed vem de contas que o usuário não segue)
+- **Envolvente** (foque em compartilhamentos e comentários, nêo curtidas)
+- **Para desconhecidos** (50% do Feed vem de contas que o usuário nêo segue)
 - **Em múltiplos formatos** (Reels para crescimento + Carrosséis para engajamento)
 - **Com ganchos fortes nos 3 primeiros segundos**
-- **Vertical (9:16)** para máxima distribuição
+- **Vertical (9:16)** para máxima distribuiçêo
 
-*Última atualização: 26 de março de 2026*
+*Última atualizaçêo: 26 de março de 2026*
